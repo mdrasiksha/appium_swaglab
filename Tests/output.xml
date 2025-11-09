@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.12.9 on win32)" generated="2025-11-06T18:19:40.236712" rpa="false" schemaversion="5">
+<suite id="s1" name="Orderplacement Test" source="C:\Users\mohamedrasik.ibrahim\PycharmProjects\Mobile_app_testing_appium\Tests\Orderplacement_Test.robot">
+<test id="s1-t1" name="Login application" line="11">
+<kw name="Open Application" owner="AppiumLibrary">
+<arg>${REMOTE_URL}</arg>
+<arg>platformName=${PLATFORM_NAME}</arg>
+<arg>deviceName=${DEVICE_NAME}</arg>
+<arg>automationName=${AUTOMATION_NAME}</arg>
+<arg>appPackage=${APP_PACKAGE}</arg>
+<arg>appActivity=${APP_ACTIVITY}</arg>
+<arg>autoGrantPermissions=true</arg>
+<doc>Opens a new application to the given Appium server.
+Capabilities of appium server, Android and iOS,
+Please check https://appium.io/docs/en/2.19/guides/caps/
+| *Option*            | *Man.* | *Description*     |
+| remote_url          | Yes    | Appium server url |
+| alias               | No     | alias             |</doc>
+<status status="PASS" start="2025-11-06T18:19:40.624057" elapsed="5.748458"/>
+</kw>
+<kw name="Login With Valid Credentials" owner="LoginPage">
+<kw name="Wait Until Element Is Visible" owner="AppiumLibrary">
+<arg>${USERNAME_FIELD}</arg>
+<arg>10s</arg>
+<doc>Waits until the element specified by the ``locator`` is visible.</doc>
+<status status="PASS" start="2025-11-06T18:19:46.373556" elapsed="1.011500"/>
+</kw>
+<kw name="Input Text" owner="AppiumLibrary">
+<msg time="2025-11-06T18:19:47.387159" level="INFO">Typing text 'standard_user' into text field 'accessibility_id=test-Username'</msg>
+<arg>${USERNAME_FIELD}</arg>
+<arg>standard_user</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-06T18:19:47.385056" elapsed="0.635921"/>
+</kw>
+<kw name="Input Text" owner="AppiumLibrary">
+<msg time="2025-11-06T18:19:48.024072" level="INFO">Typing text 'secret_sauce' into text field 'accessibility_id=test-Password'</msg>
+<arg>${PASSWORD_FIELD}</arg>
+<arg>secret_sauce</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-06T18:19:48.021976" elapsed="1.106651"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-11-06T18:19:49.131625" level="INFO">Clicking element 'accessibility_id=test-LOGIN'.</msg>
+<arg>${LOGIN_BTN}</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-06T18:19:49.129624" elapsed="0.624428"/>
+</kw>
+<status status="PASS" start="2025-11-06T18:19:46.372515" elapsed="3.382511"/>
+</kw>
+<kw name="Place first order" owner="AddtocartPage">
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-11-06T18:19:49.758022" level="INFO">Clicking element 'xpath=(//android.widget.TextView[@text="ADD TO CART"])[1]'.</msg>
+<msg time="2025-11-06T18:19:50.825308" level="INFO">xpath criteria: (//android.widget.TextView[@text="ADD TO CART"])[1]</msg>
+<arg>xpath=(//android.widget.TextView[@text="ADD TO CART"])[1]</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-06T18:19:49.756035" elapsed="1.069273"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-11-06T18:19:50.826678" level="INFO">Clicking element 'xpath=//android.view.ViewGroup[@content-desc="test-Cart"]/android.view.ViewGroup/android.widget.ImageView'.</msg>
+<msg time="2025-11-06T18:19:51.966706" level="INFO">xpath criteria: //android.view.ViewGroup[@content-desc="test-Cart"]/android.view.ViewGroup/android.widget.ImageView</msg>
+<arg>xpath=//android.view.ViewGroup[@content-desc="test-Cart"]/android.view.ViewGroup/android.widget.ImageView</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-06T18:19:50.825308" elapsed="1.141398"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-11-06T18:19:51.968800" level="INFO">Clicking element 'xpath=//android.widget.TextView[@text="CHECKOUT"]'.</msg>
+<msg time="2025-11-06T18:19:53.080071" level="INFO">xpath criteria: //android.widget.TextView[@text="CHECKOUT"]</msg>
+<arg>xpath=//android.widget.TextView[@text="CHECKOUT"]</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-06T18:19:51.966706" elapsed="1.113365"/>
+</kw>
+<kw name="Input Text" owner="AppiumLibrary">
+<msg time="2025-11-06T18:19:53.082073" level="INFO">Typing text 'John' into text field 'accessibility_id=test-First Name'</msg>
+<arg>accessibility_id=test-First Name</arg>
+<arg>John</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-06T18:19:53.081073" elapsed="1.490005"/>
+</kw>
+<kw name="Input Text" owner="AppiumLibrary">
+<msg time="2025-11-06T18:19:54.574070" level="INFO">Typing text 'Doe' into text field 'accessibility_id=test-Last Name'</msg>
+<arg>accessibility_id=test-Last Name</arg>
+<arg>Doe</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-06T18:19:54.571078" elapsed="1.136915"/>
+</kw>
+<kw name="Input Text" owner="AppiumLibrary">
+<msg time="2025-11-06T18:19:55.710987" level="INFO">Typing text '560001' into text field 'accessibility_id=test-Zip/Postal Code'</msg>
+<arg>accessibility_id=test-Zip/Postal Code</arg>
+<arg>560001</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-06T18:19:55.707993" elapsed="1.108927"/>
+</kw>
+<kw name="Click Element" owner="AppiumLibrary">
+<msg time="2025-11-06T18:19:56.819912" level="INFO">Clicking element 'xpath=//android.widget.TextView[@text="CONTINUE"]'.</msg>
+<msg time="2025-11-06T18:19:57.565061" level="INFO">xpath criteria: //android.widget.TextView[@text="CONTINUE"]</msg>
+<arg>xpath=//android.widget.TextView[@text="CONTINUE"]</arg>
+<doc>Clicks the element identified by ``locator``.</doc>
+<status status="PASS" start="2025-11-06T18:19:56.816920" elapsed="0.748141"/>
+</kw>
+<status status="PASS" start="2025-11-06T18:19:49.755026" elapsed="7.810035"/>
+</kw>
+<kw name="Close Application" owner="AppiumLibrary">
+<doc>Closes the current application and the webdriver session.</doc>
+<status status="PASS" start="2025-11-06T18:19:57.566059" elapsed="0.560858"/>
+</kw>
+<status status="PASS" start="2025-11-06T18:19:40.623049" elapsed="17.504866"/>
+</test>
+<status status="PASS" start="2025-11-06T18:19:40.241706" elapsed="17.888211"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Orderplacement Test" id="s1" pass="1" fail="0" skip="0">Orderplacement Test</stat>
+</suite>
+</statistics>
+<errors>
+<msg time="2025-11-06T18:19:40.622047" level="ERROR">Error in file 'C:\Users\mohamedrasik.ibrahim\PycharmProjects\Mobile_app_testing_appium\Tests\Orderplacement_Test.robot' on line 6: Error in file 'C:\Users\mohamedrasik.ibrahim\PycharmProjects\Mobile_app_testing_appium\Tests\LoginTest.robot' on line 8: Resource file with 'Test Cases' section is invalid.</msg>
+</errors>
+</robot>
