@@ -3,8 +3,7 @@ Library    AppiumLibrary
 Resource   ../Resources/AppConfig.robot
 Resource   ../Resources/LoginPage.robot
 Resource   ../Resources/AddtocartPage.robot
-Resource    ../Tests/LoginTest.robot
-Resource
+Resource    ../Tests/LoginTest.robotgit
 
 
 
